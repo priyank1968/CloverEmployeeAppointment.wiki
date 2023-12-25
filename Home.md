@@ -1,4 +1,4 @@
-Welcome to the GitHub repository for our project leveraging Clover's cloud-based Android point of sale (POS) platform REST API SDK. This project focuses on utilizing the REST API SDK with Kotlin to develop an Android application.
+Welcome to the GitHub repository for our project leveraging Clover's cloud-based Android point of sale (POS) platform Android SDK. This project focuses on utilizing the Android  SDK with Kotlin to develop an Android application.
 
 # About the Project
 
@@ -6,7 +6,7 @@ This repository contains the source code and documentation related to our develo
 
 # Project Overview
 
-* Technology Stack: Kotlin, Clover Android SDK, REST API
+* Technology Stack: Kotlin, Clover Android SDK
 * Objective: Develop an Android application leveraging Clover's cloud-based POS platform.
 * Main Features: Integration with Clover's APIs, Implementation of key functionalities, UI/UX considerations, etc.
 
