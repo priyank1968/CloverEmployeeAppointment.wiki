@@ -1,2 +1,0 @@
-Test
-google.ca
