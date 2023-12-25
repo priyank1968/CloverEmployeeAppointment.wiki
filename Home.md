@@ -13,12 +13,8 @@ This repository contains the source code and documentation related to our develo
 # Wiki Sections
 
 * <a href="">Getting Started</a>: Guides on setting up the development environment, SDK installation, and initial setup instructions.
+* <a href="">Project Roadmap</a>: Insights into planned features, milestones, and future enhancements for the project.
 * <a href="">Contributing Guidelines</a>: Information on how to contribute to this project, code style conventions, and pull request guidelines.
 * <a href="">Development Workflow</a>: Details about the development process, branching strategy, and release management.
 * <a href="">API Integration</a>: Documentation on integrating with Clover's Android POS platform APIs using Kotlin.
 * <a href="">Troubleshooting</a>: Common issues, debugging tips, and solutions for potential problems encountered during development.
-
-# Resources
-* <a href="">Clover Android SDK Documentation</a>: Official documentation for Clover's Android SDK.
-* <a href="">Project Roadmap</a>: Insights into planned features, milestones, and future enhancements for the project.
-* <a href="">Contributors</a>: Acknowledgment of contributors to the project.
