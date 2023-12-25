@@ -26,6 +26,9 @@ The Gitflow Workflow is a branching model that supports software development foc
 ## Release Branches (reserved for Technical Lead)
 
 - Initiated to prepare for a release, allowing only bug fixes, documentation, and release-related tasks.
+
+- **TECHNICAL LEAD'S RESPONSIBILITY**: Create a release branch, detailing the bug fixes or new features included, in the Discord text channel named "`release-notes`."
+
 - To create a release branch:
 
   - **Without Git-flow Extensions:**
@@ -64,8 +67,8 @@ The Gitflow Workflow is a branching model that supports software development foc
 6. Discuss and review the pull request with team members.
 7. Merge the feature branch into `develop` after approval.
 
-## Summary
+## Additional References
 
-The Gitflow Workflow facilitates collaborative development through feature branches, release branches, and version management. By following this workflow, contributors can create and merge features while ensuring a stable release cycle.
+Refer to the Discord text channel named "`contribution-templates`" for template messages for commits, pull requests, and release notes.
 
 For further details and examples, refer to [Vincent Driessen's original article on Gitflow](https://nvie.com/posts/a-successful-git-branching-model/).
