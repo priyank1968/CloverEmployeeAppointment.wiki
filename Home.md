@@ -6,7 +6,7 @@ This repository contains the source code and documentation related to our develo
 
 # Project Overview
 
-* Technology Stack: Kotlin, Clover Android SDK
+* Technology Stack: Kotlin, Android Studio, Clover Android SDK
 * Objective: Develop an Android application leveraging Clover's cloud-based POS platform.
 * Main Features: Integration with Clover's APIs, Implementation of key functionalities, UI/UX considerations, etc.
 
